@@ -1,0 +1,12 @@
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\domain\repository\usuario\UsuarioRepository.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\api\controller\usuario\LoginController.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\domain\service\usuario\UsuarioListagemService.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\api\controller\usuario\UsuarioListagemController.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\domain\model\Usuario.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\domain\service\usuario\UsuarioCadastroService.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\dto\usuario\UsuarioCadastroDTO.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\dto\usuario\UsuarioLoginDTO.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\ManagerApplication.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\domain\service\usuario\UsuarioLoginService.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\api\controller\usuario\UsuarioCadastroController.java
+E:\Documentos\GitHub\user_management\back\src\main\java\com\user\manager\dto\usuario\UsuarioRespostaDTO.java

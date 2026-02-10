@@ -1,0 +1,12 @@
+com\user\manager\dto\usuario\UsuarioLoginDTO.class
+com\user\manager\domain\model\Usuario.class
+com\user\manager\api\controller\usuario\UsuarioListagemController.class
+com\user\manager\domain\service\usuario\UsuarioLoginService.class
+com\user\manager\domain\service\usuario\UsuarioListagemService.class
+com\user\manager\dto\usuario\UsuarioCadastroDTO.class
+com\user\manager\ManagerApplication.class
+com\user\manager\dto\usuario\UsuarioRespostaDTO.class
+com\user\manager\domain\service\usuario\UsuarioCadastroService.class
+com\user\manager\domain\repository\usuario\UsuarioRepository.class
+com\user\manager\api\controller\usuario\LoginController.class
+com\user\manager\api\controller\usuario\UsuarioCadastroController.class
