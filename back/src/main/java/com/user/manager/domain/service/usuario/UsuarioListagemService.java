@@ -1,5 +1,6 @@
 package com.user.manager.domain.service.usuario;
 
+import com.user.manager.domain.model.usuario.Usuario;
 import com.user.manager.domain.repository.usuario.UsuarioRepository;
 import com.user.manager.dto.usuario.UsuarioRespostaDTO;
 import org.springframework.stereotype.Service;
@@ -16,12 +17,24 @@ public class UsuarioListagemService {
     }
 
     public List<UsuarioRespostaDTO> executar(boolean isSolicitanteAdmin) {
-        return repository.findAll().stream()
+        return converterParaDTO(repository.findAll(), isSolicitanteAdmin);
+    }
+
+    public List<UsuarioRespostaDTO> listarApenasAdmins(boolean isSolicitanteAdmin) {
+        return converterParaDTO(repository.findByAdminTrue(), isSolicitanteAdmin);
+    }
+
+    public List<UsuarioRespostaDTO> listarApenasUsuarios(boolean isSolicitanteAdmin) {
+        return converterParaDTO(repository.findByAdminFalse(), isSolicitanteAdmin);
+    }
+
+    private List<UsuarioRespostaDTO> converterParaDTO(List<Usuario> usuarios, boolean isAdmin) {
+        return usuarios.stream()
                 .map(u -> new UsuarioRespostaDTO(
-                    u.getId(), 
-                    u.getNome(), 
-                    isSolicitanteAdmin ? u.getEmail() : "PROTEGIDO", // Regra do ADM
-                    u.isAdmin()
+                        u.getId(), 
+                        u.getNome(), 
+                        isAdmin ? u.getEmail() : "PROTEGIDO", 
+                        u.isAdmin()
                 ))
                 .collect(Collectors.toList());
     }

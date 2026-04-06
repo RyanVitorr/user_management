@@ -1,14 +1,15 @@
-import { useState } from 'react'
-import './App.css'
+import { Routes, Route } from "react-router-dom"
+import Login from "./pages/Login"
+import Cadastro from "./pages/Cadastro"
+import ListPage from "./pages/List"
 
-function App() {
-  const [count, setCount] = useState(0)
-
+export default function App() {
   return (
-    <>
-
-    </>
+    <Routes>
+      <Route path="/" element={<Login />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/cadastrar" element={<Cadastro />} />
+      <Route path="/lista" element={<ListPage />} />
+    </Routes>
   )
 }
-
-export default App

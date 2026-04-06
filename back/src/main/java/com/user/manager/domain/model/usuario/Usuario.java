@@ -1,4 +1,4 @@
-package com.user.manager.domain.model;
+package com.user.manager.domain.model.usuario;
 
 import jakarta.persistence.*;
 
@@ -19,12 +19,11 @@ public class Usuario {
     @Column(nullable = false)
     private String senha;
 
+    @Column(nullable = false)
     private boolean admin;
 
-    // Construtor Padrão 
     public Usuario() {}
 
-    // Getters e Setters 
     public Long getId() { return id; }
     public void setId(Long id) { this.id = id; }
 
